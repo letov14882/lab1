@@ -1,0 +1,16 @@
+D:\НАУКА 4 курс\RIK\lab1\лаба1\obj\Debug\net10.0-windows\лаба1.csproj.GenerateResource.cache
+D:\НАУКА 4 курс\RIK\lab1\лаба1\obj\Debug\net10.0-windows\лаба1.GeneratedMSBuildEditorConfig.editorconfig
+D:\НАУКА 4 курс\RIK\lab1\лаба1\obj\Debug\net10.0-windows\лаба1.AssemblyInfoInputs.cache
+D:\НАУКА 4 курс\RIK\lab1\лаба1\obj\Debug\net10.0-windows\лаба1.AssemblyInfo.cs
+D:\НАУКА 4 курс\RIK\lab1\лаба1\obj\Debug\net10.0-windows\лаба1.csproj.CoreCompileInputs.cache
+D:\НАУКА 4 курс\RIK\lab1\лаба1\bin\Debug\net10.0-windows\лаба1.exe
+D:\НАУКА 4 курс\RIK\lab1\лаба1\bin\Debug\net10.0-windows\лаба1.deps.json
+D:\НАУКА 4 курс\RIK\lab1\лаба1\bin\Debug\net10.0-windows\лаба1.runtimeconfig.json
+D:\НАУКА 4 курс\RIK\lab1\лаба1\bin\Debug\net10.0-windows\лаба1.dll
+D:\НАУКА 4 курс\RIK\lab1\лаба1\bin\Debug\net10.0-windows\лаба1.pdb
+D:\НАУКА 4 курс\RIK\lab1\лаба1\obj\Debug\net10.0-windows\лаба1.Form1.resources
+D:\НАУКА 4 курс\RIK\lab1\лаба1\obj\Debug\net10.0-windows\лаба1.dll
+D:\НАУКА 4 курс\RIK\lab1\лаба1\obj\Debug\net10.0-windows\refint\лаба1.dll
+D:\НАУКА 4 курс\RIK\lab1\лаба1\obj\Debug\net10.0-windows\лаба1.pdb
+D:\НАУКА 4 курс\RIK\lab1\лаба1\obj\Debug\net10.0-windows\лаба1.genruntimeconfig.cache
+D:\НАУКА 4 курс\RIK\lab1\лаба1\obj\Debug\net10.0-windows\ref\лаба1.dll
